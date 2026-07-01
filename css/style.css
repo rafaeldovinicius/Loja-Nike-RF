@@ -1,0 +1,168 @@
+li{
+    display: inline-block;
+}
+.izap{
+    margin-top: -10px;
+    margin-bottom: 30px;
+}
+.irelogio{
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.ilogo{
+    height: 197px;
+}
+.isocial{
+    margin-top: 50px;
+    margin-bottom: 30px
+}
+.d1{
+    background-color: rgb(220, 219, 219);
+}
+.d2{
+    background-color: rgb(187, 187, 187);
+}
+.d3{
+    background-color: rgb(121, 119, 119);
+}
+.d4{
+    background-color: rgb(78, 76, 76);
+}
+.s2{
+    border-top: 4px solid black;
+    background-color: rgb(123, 120, 120);
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 20px;
+}
+ .s3 h1{
+    font-size: 24px;
+    font-weight: 800;
+    padding-top: 20px;
+    padding-bottom: 20px;
+ }
+ .s3 h2{
+    text-align: justify;
+    font-size: 16px;
+    line-height: 30px;
+    margin-left: 10%;
+    margin-right: 10%;
+ }
+ .s3 button{
+    color: rgb(255, 255, 255);
+    background-color: rgb(24, 65, 211);
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    margin-top: 10px;
+
+ }
+ .s3{
+    background-color: rgb(98, 96, 96);
+ }
+ .s4{
+    background-color: rgb(6, 126, 255);
+ }
+ .s4 img{
+    width: 15%;
+ }
+ .s4 div{
+    background-color: aliceblue;
+    padding: 3%;
+    border-radius: 20px;
+    border: 5px solid rgb(119, 0, 255);
+ }
+ .s4 h3{
+    color: rgb(0, 234, 255);
+ }
+ .s4 h5{
+    margin-left: 5%;
+    margin-right: 5%;
+    text-align: justify;
+ }
+ .s5{
+    background-color: rgb(0, 132, 255);
+ }
+ .s5 h1{
+    font-size: 20px;
+    font-weight: 900;
+ }
+ .s5 h2{
+    color: blue;
+    margin-bottom: 20px;
+
+ }
+ .s5 h3{
+    line-height: 30px;
+    margin-left: 10%;
+    margin-right: 10%;
+ }
+ .s6{
+    background-color: rgb(147, 144, 144); ;
+ }
+ .s7 img{
+    height: 450px;
+ }
+ .Funcionarios{
+   padding-left: 10%;
+   padding-right: 10%;
+ }
+ .Funcionarios div{
+   border: 2px solid rgb(3, 3, 3);
+   border-radius: 20px;
+   margin-top: 10px;
+ }
+ .Funcionarios img{
+   height: 350px;
+   border-radius: 20px;
+ }
+ .Funcionarios h1{
+   margin-top: 10px;
+   margin-bottom: 10px;
+ }
+ .Funcionarios h2{
+   font-size: 20px;
+   background-color: black;
+   color: white;
+   margin-top: 10px;
+   margin-bottom: 10px;
+ }
+ .servicos{
+   margin-left: 10%;
+   margin-right: 10%;
+ }
+ .servicos div{
+   border: 10px solid rgb(0, 0, 0);
+   border-radius: 20px;
+   background-color: rgb(102, 98, 98);
+ }
+ .servicos img{
+   height: 450px;
+   margin-top: 20px;
+   margin-bottom: 10px;
+ }
+ .servicos h1{
+  font-size: 20px;
+  margin-top: 20px;
+  color: white;
+ }
+ .parceiros3{
+   border: 10px solid black;
+   border-radius: 20px;
+   background-color: gray;
+ }
+ .parceiros3 div{
+   padding: 20px;
+   border-radius: 40px;
+   border: 15px solid black;
+
+ }
+ .fale6{
+   border: 10px solid black;
+   border-radius: 20px;
+   background-color: gray;
+ }
+ a{
+   color: white;
+ }

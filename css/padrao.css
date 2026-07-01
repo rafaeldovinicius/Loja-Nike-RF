@@ -1,0 +1,135 @@
+.col-1{
+width: 8.33%;
+}
+.col-2{
+width: 16.66%;
+}
+.col-3{
+width: 25%;
+}
+.col-4{
+width: 33.33%;
+}
+.col-5{
+width: 41.66%;
+}
+.col-6{
+width: 50%;
+}
+.col-7{
+width: 58.33%;
+}
+.col-8{
+width: 66.66%;
+}
+.col-9{
+width:74.99% ;
+}
+.col-10{
+width:83.32% ;
+}
+.col-11{
+width:91.65% ;
+}
+.col-12{
+width: 100%;
+}
+.ml-1{
+width: 8.33%;
+}
+.ml-2{
+width: 16.66%;
+}
+.ml-3{
+width: 25%;
+}
+.ml-4{
+width: 33.33%;
+}
+.ml-5{
+width: 41.66%;
+}
+.ml-6{
+width: 50%;
+}
+.ml-7{
+width: 58.33%;
+}
+.ml-8{
+width: 66.66%;
+}
+.ml-9{
+width:74.99% ;
+}
+.ml-10{
+width: 83.32;
+}
+.ml-11{
+width: 91.65%;
+}
+.ml-12{
+width: 100%;
+}
+.mr-1{
+width: 8.33%;
+}
+.mr-2{
+width: 16.66%;
+}
+.mr-3{
+width: 25%;
+}
+.mr-4{
+width: 33.33%;
+}
+.mr-5{
+width: 41.66%;
+}
+.mr-6{
+width: 50%;
+}
+.mr-7{
+width: 58.33%;
+}
+.mr-8{
+width: 66.66;
+}
+.mr-9{
+width: 74.99%;
+}
+.mr-10{
+width: 83.32%;
+}
+.mr-11{
+width: 91.65%;
+}
+.mr-12{
+width: 100%;
+}
+.esquerda{
+text-align: left;
+}
+.direita{
+text-align: right;
+}
+.centro{
+text-align: center;
+}
+.justificado{
+text-align: justify;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap; 
+}
+a{
+    text-decoration: none;
+}
+*{
+    box-sizing: border-box;
+}
+/*
+div{
+    border: 2px solid red;
+    height: 200px;
+}*/
